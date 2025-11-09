@@ -1,0 +1,85 @@
+.create-post-card {
+  background-color: var(--white);
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: var(--shadow);
+  margin-bottom: 20px;
+}
+
+.post-user-info {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.user-name {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.create-post-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.create-post-card textarea {
+  width: 100%;
+  border: 1px solid var(--secondary-color);
+  border-radius: 20px;
+  padding: 12px 16px;
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+  transition: border-color 0.3s ease;
+}
+
+.create-post-card textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+.image-preview {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.image-preview img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+}
+
+.remove-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.create-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.create-actions .action-btn {
+  flex: 1;
+  justify-content: center;
+}
+
+.create-actions .btn {
+  flex: 0 0 auto;
+}

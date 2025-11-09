@@ -1,0 +1,15 @@
+.posts-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 600px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .posts-feed {
+    padding: 16px;
+  }
+}
